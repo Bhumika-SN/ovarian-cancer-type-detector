@@ -1,0 +1,25 @@
+{
+                            "type": message_type,
+                            "id": str(new_message.id),
+                            "sender_id": current_user.id,
+                            "sender_name": current_user.name,
+                            "sender": {
+                                "name": new_message.sender.name,
+                                "picture": new_message.sender.picture
+                            },
+                            "content": content,
+                            "sent_at": new_message.sent_at.strftime("%I:%M %p"),
+                            "sent_time": new_message.sent_at.strftime("%I:%M %p"),
+                            "is_read": new_message.is_read,
+                            "is_deleted": new_message.is_deleted,
+                            "reply_to": str(new_message.reply_to),
+                            "reply_content": reply_message.content,
+                            "reply_file_name": reply_message.file_name,
+                            "reply_file_url": reply_message.file_url,
+                            "reply_file_type": reply_message.file_type,
+                            "is_group": is_group,
+                            "reply_sender": {
+                                "id": reply_message.sender.id,
+                                "name": reply_message.sender.name,
+                            }
+                        }
